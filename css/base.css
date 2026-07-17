@@ -1,0 +1,43 @@
+/* ==========================
+ *  CueDeck Base Style
+ = *========================= */
+
+:root{
+    --bg:#1b1b1b;
+    --panel:#2a2a2a;
+    --button:#3b3b3b;
+    --button-hover:#4d4d4d;
+    --accent:#2ecc71;
+    --text:#ffffff;
+    --sub:#bbbbbb;
+    --border:#555555;
+
+    --radius:10px;
+
+    --transition:.2s;
+
+    --header-height:70px;
+    --footer-height:70px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:
+    "Segoe UI",
+    "Yu Gothic UI",
+    sans-serif;
+}

@@ -1,0 +1,115 @@
+/* ==========================
+ *  Components
+ = *========================= */
+
+.deck-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+.deck-button{
+
+    aspect-ratio:1;
+
+    background:var(--button);
+
+    border:none;
+
+    border-radius:var(--radius);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:var(--transition);
+
+}
+
+.deck-button:hover{
+
+    background:var(--button-hover);
+
+}
+
+.deck-button:active{
+
+    transform:scale(.97);
+
+}
+
+.status-panel h2{
+
+    margin-bottom:15px;
+
+}
+
+#statusText{
+
+color:var(--sub);
+
+line-height:1.6;
+
+}
+
+#settingsButton{
+
+background:var(--accent);
+
+color:white;
+
+border:none;
+
+border-radius:var(--radius);
+
+padding:12px 22px;
+
+cursor:pointer;
+
+font-size:15px;
+
+transition:var(--transition);
+
+}
+
+#settingsButton:hover{
+
+opacity:.9;
+
+}
+.deck-button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.deck-button span{
+
+    display:block;
+
+    padding:10px;
+
+    text-align:center;
+
+    pointer-events:none;
+
+}
+
+.deck-button.empty{
+
+    border:2px dashed #666;
+}
+
+.deck-button.loaded{
+
+    border:2px solid var(--accent);
+}
